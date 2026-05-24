@@ -1,0 +1,34 @@
+<style>
+    *{
+        padding:0;
+        margin: 0;
+    }
+    div{
+        background-color: rgb(44, 212, 125);
+        width: 100%;
+        height: 0%;
+        transition: 2s;
+    }
+    .heightmax{
+        height: 100%;
+    }
+    button{
+        margin-left: 45%;
+        cursor: pointer;
+    }
+</style>
+<div id="box">
+    
+</div>
+<button onclick="change()" >Game Start</button>
+<script>
+    //select the box
+    var box=document.getElementById("box")
+
+    function change()
+    {
+        box.setAttribute("class","heightmax")
+    }
+  
+
+</script>
